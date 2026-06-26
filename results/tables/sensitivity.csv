@@ -1,0 +1,9 @@
+Parameter,Value,Recall@10,NDCG@10,Observation
+kg_alpha,0.0,0.3066346687905432,0.17264416404909172,Higher values rely more on knowledge graph signals.
+kg_alpha,0.1,0.3048007293839012,0.16107943797374485,Higher values rely more on knowledge graph signals.
+kg_alpha,0.3,0.27416870146610356,0.13838652727324086,Higher values rely more on knowledge graph signals.
+kg_alpha,0.5,0.24822107877555727,0.12703498789484977,Higher values rely more on knowledge graph signals.
+kg_alpha,0.7,0.236682979994341,0.1221348869778134,Higher values rely more on knowledge graph signals.
+kg_alpha,1.0,0.227209373002316,0.11857597551048205,Higher values rely more on knowledge graph signals.
+stage_gate,False,0.2666757490332519,0.13445660328299294,Dynamic gate distinguishes exploration and deepening histories.
+stage_gate,True,0.25958102344298545,0.13150820940502192,Dynamic gate distinguishes exploration and deepening histories.

@@ -1,0 +1,15 @@
+seed: 2026
+demo: false
+max_seq_len: 50
+hidden_dim: 64
+epochs:
+  gru4rec: 20
+  sasrec: 20
+top_k: [5, 10, 20]
+kg_alpha: 0.35
+stage_gate: true
+dropout: 0.2
+notes: >
+  Use this as the starting point for formal MOOCCube experiments. Put prepared
+  CSV files in data/processed and run scripts/run_experiments.py --data-dir data/processed.
+

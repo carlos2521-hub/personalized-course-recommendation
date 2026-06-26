@@ -1,0 +1,13 @@
+Type,Count
+course_nodes,706
+concept_nodes,114843
+teacher_nodes,525
+category_nodes,141
+edge_concept_cooccur,264342
+edge_concept_parent,114475
+edge_concept_prerequisite,905
+edge_has_category,706
+edge_has_concept,53708
+edge_same_category,75592
+edge_same_teacher,738
+edge_taught_by,706

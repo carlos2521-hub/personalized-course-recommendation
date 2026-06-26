@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+.venv/
+venv/
+
+# Datasets and trained artifacts are intentionally excluded.
+data/raw/
+data/processed/
+data/external/
+models/
+checkpoints/
+
+# Keep generated result tables and figures under version control.
+!results/
+!results/tables/
+!results/figures/
+!results/logs/
+results/logs/*.tmp
+

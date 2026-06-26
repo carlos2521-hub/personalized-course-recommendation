@@ -1,0 +1,15 @@
+{
+  "source": "official_mooccube_full:data/raw/MOOCCube",
+  "seed": 2026,
+  "full_data": true,
+  "users_all": 199199,
+  "users_evaluable": 95423,
+  "courses": 706,
+  "interactions": 682753,
+  "hidden_dim": 64,
+  "max_seq_len": 50,
+  "gru_epochs": 3,
+  "sasrec_epochs": 3,
+  "kg_alpha": 0.35,
+  "note": "No user/course sampling was used. Users with fewer than 3 courses cannot support leave-one-out next-course prediction."
+}

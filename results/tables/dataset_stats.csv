@@ -1,0 +1,10 @@
+Metric,Value
+Source,official_mooccube_full:data/raw/MOOCCube
+Users,199199
+Courses,706
+Interactions,682753
+Evaluable users,95423
+Knowledge graph edges,511172
+Mean sequence length,3.4275
+Median sequence length,2.0
+Sparsity,0.995145
